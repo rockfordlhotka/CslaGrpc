@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/CslaGrpc.BusinessObjects/CslaGrpc.BusinessObjects.csproj" />
+    <Project Path="src/CslaGrpc.Client/CslaGrpc.Client.csproj" />
+    <Project Path="src/CslaGrpc.Server/CslaGrpc.Server.csproj" />
+  </Folder>
+</Solution>
