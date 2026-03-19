@@ -10,8 +10,12 @@ var builder = Host.CreateDefaultBuilder(args);
 builder.ConfigureServices(services =>
 {
     services.AddCsla(o =>
-        o.DataPortal().UseGrpcProxy(options =>
-            options.DataPortalUrl = "http://localhost:5001"
+        o.DataPortal(p =>
+            p.AddClientSideDataPortal(c =>
+                c.UseGrpcProxy(options =>
+                    options.DataPortalUrl = "http://localhost:5001"
+                )
+            )
         )
     );
 });
